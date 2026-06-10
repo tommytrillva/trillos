@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #07090f;
+  --color-surface: #0c0f1a;
+  --color-accent: #7c3aed;
+  --color-accent-soft: #a78bfa;
+  --color-cyan: #22d3ee;
+  --color-line: rgba(148, 163, 184, 0.12);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-base);
+  background-image:
+    radial-gradient(900px 500px at 85% -10%, rgba(124, 58, 237, 0.18), transparent 60%),
+    radial-gradient(700px 400px at -10% 100%, rgba(34, 211, 238, 0.10), transparent 60%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+}
+
+.glass {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 1rem;
+}
+
+.glass-hover {
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-hover:hover {
+  border-color: rgba(167, 139, 250, 0.45);
+  box-shadow: 0 8px 40px rgba(124, 58, 237, 0.12);
+  transform: translateY(-1px);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+input[type="range"] {
+  accent-color: var(--color-accent);
+}
+
+/* React Flow dark overrides */
+.react-flow__attribution {
+  background: transparent;
+  color: rgba(148, 163, 184, 0.4);
+}
